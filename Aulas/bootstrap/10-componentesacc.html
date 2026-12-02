@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accordion - Sanfona</title>
+  <link rel="stylesheet" href="css/bootstrap.min.css">
+</head>
+<body>
+  <div class="container">
+    <div class="accordion accordion-flush" id="accordionFaq">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta1" aria-expanded="true" aria-controls="pergunta1">
+            1. Como funciona a entrega dos trabalhos no GitHub? 
+          </button>
+        </h2>
+        <div id="pergunta1" class="accordion-collapse collapse show" data-bs-parent="accordionFaq">
+          <div class="accordion-body">
+            Os projetos devem ser enviados para repositório.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">
+            2. Posso utilizar CSS personalizado junto com Bootstrap? 
+          </button>
+        </h2>
+        <div id="pergunta2" class="accordion-collapse collapse" data-bs-parent="accordionFaq">
+          <div class="accordion-body">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. In tenetur quas consequatur quasi laboriosam ut possimus explicabo ipsam, sint ex rerum nemo? Facilis deserunt pariatur aspernatur hic accusamus nostrum vel.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#pergunta3" aria-expanded="false" aria-controls="pergunta3">
+            3. O Bootstrap precisa do Jquery? 
+          </button>
+        </h2>
+        <div id="pergunta3" class="accordion-collapse collapse" data-bs-parent="accordionFaq">
+          <div class="accordion-body">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Corrupti, aliquam! Nesciunt tempora sint beatae soluta in itaque hic magni natus odio, quaerat iste magnam commodi ratione nisi totam quos expedita!
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
